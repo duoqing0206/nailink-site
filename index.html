@@ -2,18 +2,26 @@
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>nailink</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);color:#fff;min-height:100vh}
-.wrap{max-width:900px;margin:0 auto;padding:48px 20px}
-h1{font-size:42px;margin:0 0 8px}.sub{opacity:.8;margin-bottom:32px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.card{background:rgba(255,255,255,.12);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:22px;text-decoration:none;color:#fff}
-.card h2{margin:0 0 8px;font-size:20px}.card p{margin:0;opacity:.85;line-height:1.6}
-.foot{margin-top:36px;opacity:.7;font-size:14px}
-</style></head><body><div class="wrap">
-<h1>nailink</h1><div class="sub">AI 漫剧 · 旅行攻略 · 小工具</div>
-<div class="grid">
-<a class="card" href="hangzhou/"><h2>杭州两天一晚攻略</h2><p>西湖、灵隐、河坊街，含地图与预算</p></a>
-<a class="card" href="mailto:hi@nailink.localhost.cc"><h2>联系我</h2><p>hi@nailink.localhost.cc</p></a>
-</div>
-<div class="foot">nailink.localhost.cc</div>
-</div></body></html>
+*{box-sizing:border-box}body{margin:0;font-family:"Songti SC","STSong","SimSun",serif;background:#101613;color:#f2efe6;min-height:100vh}
+.hero{min-height:62vh;background:url('https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1600') center/cover;display:flex;align-items:flex-end;padding:24px}
+.panel{background:rgba(16,24,20,.82);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:28px;max-width:760px;width:100%}
+.kicker{color:#e8a08a;letter-spacing:.18em;font-size:14px}
+h1{font-size:52px;margin:10px 0}h1 span{color:#7fd6ae}
+.sub{font-size:19px;line-height:1.7;opacity:.92}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:rgba(255,255,255,.07);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:24px;text-decoration:none;color:#f2efe6}
+.card h2{margin:0 0 10px;font-size:24px}.card p{margin:0;opacity:.85;line-height:1.7;font-size:16px}
+.tag{display:inline-block;background:#b3402a;color:#fff;padding:4px 12px;border-radius:6px;font-size:14px;margin-bottom:12px}
+.foot{opacity:.6;margin-top:32px;font-size:14px}
+</style></head><body>
+<section class="hero"><div class="panel">
+<div class="kicker">AI 漫剧 · 旅行攻略 · 小工具</div>
+<h1>nailink<span>的站点</span></h1>
+<div class="sub">神鹿与红油纸伞当铺的创作地，也放我做的旅行攻略。西湖、灵隐与河坊街那一版在下面。</div>
+</div></section>
+<div class="wrap"><div class="grid">
+<a class="card" href="hangzhou/"><span class="tag">杭州</span><h2>杭州两天一晚</h2><p>西湖、灵隐与河坊街。动车往返约 ¥101–102，总账约 ¥396–477，500 预算内。</p></a>
+<a class="card" href="mailto:hi@nailink.localhost.cc"><span class="tag">联系</span><h2>hi@nailink.localhost.cc</h2><p>合作、投稿、漫剧交流都发这里。</p></a>
+</div><div class="foot">nailink.localhost.cc</div></div>
+</body></html>
